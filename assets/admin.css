@@ -1,0 +1,79 @@
+/* Settings > PI Smart Header. Same visual line as the other PlayInteractive plugins: soft cards, pill tabs, switches. */
+.pish-wrap { max-width: 1080px; margin: 20px 20px 0 0; color: #0f172a; }
+.pish-wrap > .notice { margin: 0 0 16px; border-radius: 8px; }
+
+/* Header and tabs */
+.pish-header { display: flex; align-items: center; gap: 12px; padding: 18px 28px; margin-bottom: 16px; background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; box-shadow: 0 1px 3px rgba(15, 23, 42, .04); }
+.pish-wrap .pish-icon { width: 24px; height: 24px; font-size: 24px; }
+.pish-title { font-size: 20px; font-weight: 700; }
+.pish-badge { padding: 2px 8px; font-size: 11px; font-weight: 600; text-transform: uppercase; color: #475569; background: #f1f5f9; border: 1px solid #e2e8f0; border-radius: 6px; }
+.pish-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; padding-bottom: 12px; border-bottom: 1px solid #e2e8f0; }
+.pish-tab { padding: 8px 18px; font-size: 13px; font-weight: 600; color: #475569; text-decoration: none; border-radius: 10px; transition: background-color .15s ease, color .15s ease; }
+.pish-tab:hover { color: #0f172a; background: #fff; }
+.pish-tab.is-active, .pish-tab.is-active:hover, .pish-tab.is-active:focus { color: #fff; background: #0f172a; }
+
+/* Cards */
+.pish-wrap .pish-card { margin: 0 0 20px; padding: 8px 28px 16px; background: #fff; border: 1px solid #e2e8f0; border-radius: 14px; box-shadow: 0 1px 3px rgba(15, 23, 42, .04); }
+.pish-wrap .pish-card h2 { margin: 0 0 8px; padding: 14px 0; font-size: 16px; font-weight: 600; color: #0f172a; border-bottom: 1px solid #f1f5f9; }
+.pish-wrap details.pish-card summary { cursor: pointer; }
+.pish-wrap details.pish-card summary h2 { display: inline-block; width: calc(100% - 24px); margin: 0; vertical-align: middle; border: 0; }
+.pish-wrap details.pish-card[open] summary { margin-bottom: 8px; border-bottom: 1px solid #f1f5f9; }
+
+/* Rows and controls */
+.pish-wrap .form-table { margin: 0; }
+.pish-wrap .form-table th { width: 240px; padding: 18px 20px 18px 0; font-size: 13px; font-weight: 600; color: #334155; }
+.pish-wrap .form-table td { padding: 12px 0; }
+.pish-wrap .form-table tr + tr > * { border-top: 1px solid #f8fafc; }
+.pish-wrap .description { margin-top: 6px; font-size: 12px; color: #64748b; }
+.pish-wrap input[type="text"], .pish-wrap input[type="number"], .pish-wrap select { min-height: 40px; font-size: 14px; background-color: #fff; border: 1px solid #cbd5e1; border-radius: 10px; }
+.pish-wrap input[type="text"] { width: 100%; max-width: 400px; padding: 0 12px; }
+.pish-wrap input[type="number"] { width: 88px; padding: 0 6px 0 12px; }
+.pish-wrap select { width: 100%; max-width: 400px; padding: 0 32px 0 12px; }
+.pish-wrap input[type="text"]:focus, .pish-wrap input[type="number"]:focus, .pish-wrap select:focus { border-color: #2563eb; box-shadow: 0 0 0 3px rgba(37, 99, 235, .18); outline: 2px solid transparent; }
+
+/* Checkboxes shown as switches */
+.pish-wrap input[type="checkbox"] { appearance: none; -webkit-appearance: none; position: relative; width: 40px; min-width: 40px; height: 22px; margin: 0 10px 0 0; vertical-align: middle; background: #cbd5e1; border: 0; border-radius: 22px; box-shadow: none; transition: background-color .2s ease; }
+.pish-wrap input[type="checkbox"]::before, .pish-wrap input[type="checkbox"]:checked::before { content: ""; position: absolute; top: 3px; left: 3px; width: 16px; height: 16px; margin: 0; background: #fff; border-radius: 50%; box-shadow: 0 1px 3px rgba(15, 23, 42, .2); transition: transform .2s ease; }
+.pish-wrap input[type="checkbox"]:checked { background: #2563eb; }
+.pish-wrap input[type="checkbox"]:checked::before { transform: translateX(18px); }
+.pish-wrap input[type="checkbox"]:focus-visible { outline: 2px solid #2563eb; outline-offset: 2px; }
+.pish-wrap .form-table td label:has(input[type="checkbox"]) { display: flex; align-items: center; }
+
+.pish-wrap .pish-colors { display: grid; gap: 10px; margin: 14px 0; }
+.pish-wrap .pish-color { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 28px; }
+.pish-wrap .pish-colors label { display: inline-flex; align-items: center; gap: 10px; margin: 0; }
+.pish-wrap .pish-color-name { min-width: 120px; }
+.pish-wrap input[type="range"] { width: 140px; accent-color: #2563eb; }
+.pish-wrap output { min-width: 4ch; font-variant-numeric: tabular-nums; }
+.pish-wrap input[type="color"] { width: 56px; height: 36px; padding: 4px; background: #fff; border: 1px solid #cbd5e1; border-radius: 10px; cursor: pointer; }
+.pish-wrap input[type="color"]::-webkit-color-swatch-wrapper { padding: 0; }
+.pish-wrap input[type="color"]::-webkit-color-swatch { border: 1px solid #e2e8f0; border-radius: 6px; }
+.pish-wrap input[type="color"]::-moz-color-swatch { border: 1px solid #e2e8f0; border-radius: 6px; }
+
+.pish-actions { display: flex; justify-content: flex-end; }
+.pish-wrap .pish-actions .button-primary { min-height: 42px; padding: 0 28px; font-size: 14px; font-weight: 600; color: #fff; background: #0f172a; border-color: #0f172a; border-radius: 10px; }
+.pish-wrap .pish-actions .button-primary:hover, .pish-wrap .pish-actions .button-primary:focus { color: #fff; background: #1e293b; border-color: #1e293b; }
+.pish-credit { margin: 24px 0 0; font-size: 12px; color: #64748b; text-align: center; }
+
+/* CSS guide tab */
+.pish-intro, .pish-docs .description { margin: 0 0 14px; font-size: 13px; line-height: 1.6; color: #475569; }
+.pish-docs table.widefat { border: 1px solid #e2e8f0; border-radius: 10px; border-collapse: separate; border-spacing: 0; overflow: hidden; box-shadow: none; }
+.pish-docs th { background: #f8fafc; font-weight: 600; }
+.pish-docs td:first-child { white-space: nowrap; }
+.pish-docs code { border-radius: 4px; }
+.pish-docs pre { overflow: auto; padding: 12px 14px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 10px; }
+.pish-docs pre code { background: none; padding: 0; }
+.pish-docs-table { margin-bottom: 12px; }
+
+@media (max-width: 782px) {
+  .pish-wrap { margin-right: 10px; }
+  .pish-header { padding: 16px; }
+  .pish-wrap .pish-card { padding: 4px 16px 12px; }
+  .pish-wrap .form-table th { width: auto; padding: 12px 0 0; border: 0; }
+  .pish-wrap .form-table td { padding: 8px 0 14px; border: 0; }
+  .pish-wrap .form-table tr + tr > * { border: 0; }
+  .pish-wrap .form-table tr + tr > th { border-top: 1px solid #f1f5f9; }
+  .pish-docs-table { overflow-x: auto; }
+  .pish-docs table.widefat { min-width: 520px; }
+  .pish-docs td:first-child { white-space: normal; overflow-wrap: anywhere; }
+}

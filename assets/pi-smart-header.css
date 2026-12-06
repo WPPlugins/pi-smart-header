@@ -1,0 +1,69 @@
+/* Base
+ * Positioning (position/top/left/right/width) is owned by the critical CSS (first paint) and by the JS
+ * (inline, final word). Variables used here are defined by the critical CSS:
+ *   --pish-top    top offset (Top Offset option + admin bar when it is fixed)
+ *   --pish-z      z-index
+ * Optional, can be overridden from the theme:
+ *   --pish-hide-extra  extra distance used when hiding, so shadows do not peek out (default 24px)
+ *   --pish-enter-duration / --pish-enter-easing / --pish-enter-wait  page-load entrance (see below)
+ *
+ * Page-load entrance: its keyframes and rule are printed with the critical CSS (PHP, class PISH_Frontend), so they
+ * apply from the first paint, and only while html does not have the class .pish-ready (added by the JS once the
+ * entrance is over). Its hidden position mirrors .pish--hidden below: keep the two formulas in sync.
+ */
+.pish {
+  z-index: var(--pish-z, 9999);
+}
+/* Doubled class: wins over builder rules (e.g. Elementor containers) that set their own transition list. */
+.pish.pish {
+  transition: transform 0.4s ease-in-out, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Disable transitions while pre-init (the JS adds/removes the class) to avoid animating the initial state.
+ * Nothing is hidden here: if the JS never runs, the header simply stays visible. */
+html.pish-preinit .pish.pish {
+  transition: none !important;
+}
+
+/* Method / mode flags (state hooks for themes, set by the JS; they do not change positioning) */
+.pish--method-sticky {}
+.pish--method-fixed  {}
+.pish--mode-always {}
+.pish--mode-autohide {}
+.pish--mode-static {}
+
+/* States.
+ * Hidden = moved up by its own height + the top offset (+ extra), so nothing remains on screen.
+ * Visible = "none" (not translateY(0)): a transform would turn the header into the containing block of
+ * any position:fixed descendant (full-screen menus, panels). */
+.pish.pish--hidden  { transform: translateY(calc(-100% - var(--pish-top, 0px) - var(--pish-hide-extra, 24px))); }
+.pish.pish--visible { transform: none; opacity: 1; }
+
+/* No will-change here: like a transform, it would turn the header into the containing block of any
+ * position:fixed descendant (full-screen menus, panels). */
+
+/* Breakpoint flag: auto-hide is switched off by the "Below Mode" setting */
+.pish--disabled-bp {}
+
+/* Scroll flags (set on the header elements only):
+ *   .pish--scrolled   page scrolled away from the top
+ *   .pish--scrolling  temporary, while the user is scrolling (removed ~140ms after the last scroll event)
+ *   .pish-dir-up / .pish-dir-down  last scroll direction */
+.pish--scrolled {}
+.pish--scrolling {}
+.pish-dir-up {}
+.pish-dir-down {}
+
+/* Spacer (created by the JS for "fixed" headers that are not overlays, to keep the layout in place) */
+.pish-spacer { display: block; width: 100%; height: 0; pointer-events: none; }
+
+/* === Overlay helpers =============================================== */
+/* --pish-height is kept up to date by the JS (current header height) */
+:root { --pish-height: 0px; }
+
+/* Use on targets (anchors/sections) to avoid being covered by overlay header */
+.pish-offset-target { scroll-margin-top: var(--pish-height); }
+
+@media (prefers-reduced-motion: reduce) {
+  .pish.pish { transition: none; }
+}

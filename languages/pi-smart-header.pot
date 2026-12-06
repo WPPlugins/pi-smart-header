@@ -1,0 +1,624 @@
+# Copyright (C) 2026 PlayInteractive
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: PI Smart Header 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/pi-smart-header\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-12-02T11:03:07+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: pi-smart-header\n"
+
+#. Plugin Name of the plugin
+#: pi-smart-header.php
+#: includes/class-pish-admin.php:163
+#: includes/class-pish-admin.php:164
+#: includes/class-pish-metabox.php:103
+msgid "PI Smart Header"
+msgstr ""
+
+#. Description of the plugin
+#: pi-smart-header.php
+msgid "Smart header for any theme: sticky, hide on scroll down, color change by section and a smooth page-load entrance."
+msgstr ""
+
+#. Author of the plugin
+#: pi-smart-header.php
+msgid "PlayInteractive"
+msgstr ""
+
+#. Author URI of the plugin
+#: pi-smart-header.php
+msgid "https://playinteractive.it"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:21
+#: includes/class-pish-admin.php:49
+msgid "Header element"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:22
+msgid "Set by the JavaScript on every element matching the Header element setting. Combine them in your CSS, for example: .pish.pish--hidden or .pish.pish--scrolled.pish-dark."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:24
+msgid "Always"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:24
+msgid "Base class of every managed header. Use it to scope your rules, so they never match the body."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:25
+#: includes/class-pish-admin-docs.php:26
+msgid "State"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:25
+msgid "The header is shown."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:26
+msgid "The header is hidden (moved out of the viewport). Only when the header is set to hide on scroll down."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:27
+msgid "Scroll"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:27
+msgid "The page is scrolled away from the very top. Removed when the scroll position returns to 0."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:28
+msgid "Scroll (temporary)"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:28
+msgid "Present only while the user is scrolling; removed about 140 ms after the last scroll event."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:29
+#: includes/class-pish-admin-docs.php:30
+msgid "Scroll direction"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:29
+msgid "Last scroll direction is down. It stays after the scrolling stops. The direction reverses only after a movement of at least the Sensitivity setting."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:30
+msgid "Last scroll direction is up. It replaces .pish-dir-down and vice versa."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:31
+#: includes/class-pish-admin-docs.php:32
+msgid "Color"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:31
+msgid "Dark header style. Taken from the page or site setting; changed automatically when Color by section is on."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:32
+msgid "Light header style. Replaces .pish-dark and vice versa."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:33
+#: includes/class-pish-admin-docs.php:34
+#: includes/class-pish-admin.php:73
+#: includes/class-pish-metabox.php:129
+msgid "Position"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:33
+msgid "Overlay header: it is placed over the content."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:34
+msgid "The header sits above the content (not an overlay)."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:35
+#: includes/class-pish-admin-docs.php:36
+#: includes/class-pish-admin-docs.php:37
+msgid "Mode"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:35
+msgid "Effective mode: always visible. Reflects the small screens setting on small screens."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:36
+msgid "Effective mode: auto-hide on scroll down."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:37
+msgid "Effective mode: static, the header scrolls with the page."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:38
+#: includes/class-pish-admin-docs.php:39
+#: includes/class-pish-admin-docs.php:88
+#: includes/class-pish-admin-docs.php:89
+#: includes/class-pish-admin-docs.php:90
+msgid "Method"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:38
+msgid "Positioning method is Sticky."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:39
+msgid "Positioning method is Fixed."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:40
+msgid "Breakpoint"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:40
+msgid "Auto-hide is switched off by the small screens setting."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:44
+msgid "Body element"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:45
+msgid "Added by PHP to the body class, based on the style and position of each page (the site settings when the page has no choice of its own). The same names are also used on the header: scope your rules with .pish to target only the header."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:47
+#: includes/class-pish-admin-docs.php:48
+msgid "Page setting"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:47
+msgid "Header style of the current page. It is not updated by Color by section."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:48
+msgid "Header position of the current page."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:52
+msgid "Root element (html)"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:53
+msgid "Used by the plugin on the html element. Scroll classes are never set here, only on the header."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:55
+msgid "Temporary"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:55
+msgid "Present for a fraction of a second at start-up: transitions are disabled so the initial state is not animated."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:56
+msgid "Until the entrance ends"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:56
+msgid "The page-load entrance applies only while this selector matches. The class pish-ready is added to html once the entrance is over (or not needed), and it is never removed."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:57
+msgid "Dynamic color"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:57
+msgid "Attribute with the current color (dark or light) detected under the sampling line. Only when Color by section is on."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:61
+msgid "CSS variables"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:62
+msgid "Available everywhere in your CSS with var(--name)."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:64
+msgid "Updated by JS"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:64
+msgid "Current height of the header in pixels. Useful for padding or scroll offsets under an overlay header."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:65
+#: includes/class-pish-admin-docs.php:66
+#: includes/class-pish-admin-docs.php:67
+msgid "Printed by PHP"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:65
+msgid "Top offset of the header: the Distance from the top setting, plus the admin bar height when it is shown."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:66
+msgid "The Distance from the top setting alone."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:67
+msgid "z-index of the header (filter pish_z_index)."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:68
+#: includes/class-pish-admin-docs.php:69
+#: includes/class-pish-admin-docs.php:70
+#: includes/class-pish-admin-docs.php:72
+msgid "Optional, set it in your CSS"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:68
+msgid "Duration of the page-load entrance. Default .4s."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:69
+msgid "Easing of the page-load entrance. Default ease-in-out."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:70
+msgid "Longest time the header is held out of view while the page loads. Default 1s. The JavaScript ends the wait earlier, as soon as the page and its fonts are loaded."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:71
+msgid "Set by JS"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:71
+msgid "Starting distance of the entrance, fixed in pixels when the slide begins. Do not set it."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:72
+msgid "Extra distance used when hiding, so shadows do not peek out. Default 24px."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:76
+msgid "Classes and attributes for your markup"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:77
+msgid "You add these to your own elements."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:79
+msgid "On page sections"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:79
+msgid "With Color by section on, the header takes this color while the section is under the sampling line."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:80
+msgid "On anchors or sections"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:80
+msgid "Applies scroll-margin-top equal to the header height, so anchor links are not covered by an overlay header."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:81
+msgid "Created by the plugin"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:81
+msgid "Empty element inserted before a Fixed header that is not an overlay, to keep the layout in place. Do not remove it."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:85
+msgid "JavaScript API"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:86
+msgid "Global object window.PISmartHeader."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:88
+msgid "Looks again for headers and color sections. Call it after adding a header or sections with JavaScript."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:89
+msgid "Shows the header and keeps it visible until every pin is released (for example while a custom panel is open)."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:90
+msgid "Releases a pin created with the same reason."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:94
+msgid "PHP hooks"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:95
+msgid "Filters and actions for themes and other plugins."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:97
+#: includes/class-pish-admin-docs.php:98
+#: includes/class-pish-admin-docs.php:99
+#: includes/class-pish-admin-docs.php:100
+#: includes/class-pish-admin-docs.php:101
+msgid "Filter"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:97
+msgid "Return true to switch the plugin off for the current request. Receives the current state (bool)."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:98
+msgid "Changes the z-index of the header. Default 9999."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:99
+msgid "CSS selector of elements that keep the header visible while they match, for example an open menu. Default [aria-expanded=\"true\"]."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:100
+msgid "Changes the post ID used to read the per-page header settings."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:101
+msgid "Post types that get the PI Smart Header box."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:114
+msgid "Style the header only after the page has been scrolled"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:115
+msgid "Dark text on the light header, only while it is visible"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:116
+msgid "Shrink the logo while scrolling down"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:117
+msgid "Slower, softer page-load entrance"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:118
+msgid "Leave room for an overlay header"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:125
+msgid "Reference of everything the plugin adds to the page. Use it to style the header in your theme or custom CSS according to the scroll state."
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:137
+msgid "Name"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:138
+msgid "Set"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:139
+msgid "Description"
+msgstr ""
+
+#: includes/class-pish-admin-docs.php:157
+msgid "Examples"
+msgstr ""
+
+#: includes/class-pish-admin.php:28
+msgid "Behavior"
+msgstr ""
+
+#: includes/class-pish-admin.php:29
+msgid "Appearance"
+msgstr ""
+
+#: includes/class-pish-admin.php:30
+msgid "Advanced"
+msgstr ""
+
+#: includes/class-pish-admin.php:41
+msgid "Hides on scroll down, returns on scroll up"
+msgstr ""
+
+#: includes/class-pish-admin.php:42
+msgid "Stays always visible"
+msgstr ""
+
+#: includes/class-pish-admin.php:43
+msgid "Scrolls away with the page"
+msgstr ""
+
+#: includes/class-pish-admin.php:51
+msgid "The class or ID of your header, for example .site-header"
+msgstr ""
+
+#: includes/class-pish-admin.php:55
+msgid "When the page is scrolled"
+msgstr ""
+
+#: includes/class-pish-admin.php:61
+msgid "On small screens"
+msgstr ""
+
+#: includes/class-pish-admin.php:63
+msgid "Same as above"
+msgstr ""
+
+#: includes/class-pish-admin.php:67
+msgid "Entrance"
+msgstr ""
+
+#: includes/class-pish-admin.php:69
+msgid "Slide the header in from above when the page opens"
+msgstr ""
+
+#: includes/class-pish-admin.php:76
+msgid "Used on every page, unless a single page chooses otherwise."
+msgstr ""
+
+#: includes/class-pish-admin.php:80
+#: includes/class-pish-metabox.php:135
+msgid "Header colors"
+msgstr ""
+
+#: includes/class-pish-admin.php:83
+msgid "Color text and logo in your theme or CSS."
+msgstr ""
+
+#: includes/class-pish-admin.php:87
+msgid "Background while scrolling"
+msgstr ""
+
+#: includes/class-pish-admin.php:92
+msgid "Color by section"
+msgstr ""
+
+#: includes/class-pish-admin.php:94
+msgid "Change the header colors according to the section below it"
+msgstr ""
+
+#. translators: keep the attribute and its values unchanged.
+#: includes/class-pish-admin.php:96
+msgid "Add data-header-color=\"light\" or \"dark\" to your sections."
+msgstr ""
+
+#: includes/class-pish-admin.php:100
+msgid "Positioning method"
+msgstr ""
+
+#: includes/class-pish-admin.php:103
+msgid "Sticky (recommended)"
+msgstr ""
+
+#: includes/class-pish-admin.php:104
+msgid "Fixed (if Sticky does not work)"
+msgstr ""
+
+#: includes/class-pish-admin.php:109
+msgid "Distance from the top"
+msgstr ""
+
+#: includes/class-pish-admin.php:111
+#: includes/class-pish-admin.php:298
+msgid "px"
+msgstr ""
+
+#: includes/class-pish-admin.php:115
+msgid "Do not hide at the start"
+msgstr ""
+
+#: includes/class-pish-admin.php:117
+msgid "px from the top of the page"
+msgstr ""
+
+#: includes/class-pish-admin.php:121
+msgid "Sensitivity"
+msgstr ""
+
+#: includes/class-pish-admin.php:123
+msgid "px of scrolling before reacting"
+msgstr ""
+
+#: includes/class-pish-admin.php:127
+msgid "Color reading point"
+msgstr ""
+
+#: includes/class-pish-admin.php:129
+msgid "% of the header height (50 = center)"
+msgstr ""
+
+#: includes/class-pish-admin.php:133
+msgid "Uninstall"
+msgstr ""
+
+#: includes/class-pish-admin.php:135
+msgid "Delete all settings when the plugin is deleted"
+msgstr ""
+
+#: includes/class-pish-admin.php:181
+#: includes/class-pish-admin.php:192
+msgid "Settings"
+msgstr ""
+
+#: includes/class-pish-admin.php:193
+msgid "CSS guide"
+msgstr ""
+
+#: includes/class-pish-admin.php:199
+msgid "You do not have permission to access this page."
+msgstr ""
+
+#: includes/class-pish-admin.php:216
+msgid "Secondary menu"
+msgstr ""
+
+#. translators: %s: PlayInteractive, linked to its website.
+#: includes/class-pish-admin.php:239
+#, php-format
+msgid "Developed by %s"
+msgstr ""
+
+#: includes/class-pish-admin.php:296
+msgid "Screens up to this width"
+msgstr ""
+
+#: includes/class-pish-admin.php:303
+msgid "Add a background when the page is scrolled"
+msgstr ""
+
+#: includes/class-pish-admin.php:305
+msgid "Dark background"
+msgstr ""
+
+#: includes/class-pish-admin.php:306
+msgid "Light background"
+msgstr ""
+
+#: includes/class-pish-admin.php:308
+msgid "Add a soft shadow"
+msgstr ""
+
+#: includes/class-pish-admin.php:363
+msgid "Opacity"
+msgstr ""
+
+#: includes/class-pish-metabox.php:109
+msgid "Over the content"
+msgstr ""
+
+#: includes/class-pish-metabox.php:109
+msgid "Before the content"
+msgstr ""
+
+#: includes/class-pish-metabox.php:115
+msgid "Dark background, light text"
+msgstr ""
+
+#: includes/class-pish-metabox.php:116
+msgid "Light background, dark text"
+msgstr ""
+
+#. translators: %s: name of the position chosen in the plugin settings.
+#: includes/class-pish-metabox.php:132
+#, php-format
+msgid "Default (%s)"
+msgstr ""
+
+#. translators: %s: name of the colors chosen in the plugin settings.
+#: includes/class-pish-metabox.php:138
+#, php-format
+msgctxt "colors"
+msgid "Default (%s)"
+msgstr ""
+
+#: includes/class-pish-options.php:170
+msgid "The CSS selector is empty or contains characters that are not allowed. The previous value has been kept."
+msgstr ""
